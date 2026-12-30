@@ -1,0 +1,140 @@
+/* ============================================================
+   HindiAnimestuff — HD Movies & Series (hdvb) pages
+   Reuses :root variables of style.css. Anime pages are NOT touched.
+   ============================================================ */
+
+/* ---------- hub (hd.html) ---------- */
+.hd-toolbar { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; margin: 0 0 12px; }
+.hd-search {
+  flex: 1 1 220px; min-width: 0; display: flex; align-items: center; gap: 8px;
+  background: var(--surface); border: 1px solid var(--border); border-radius: 14px; padding: 0 12px;
+}
+.hd-search svg { width: 18px; height: 18px; flex: none; color: var(--muted); }
+.hd-search input {
+  flex: 1; min-width: 0; background: none; border: 0; outline: none; color: var(--text);
+  font: inherit; padding: 12px 0;
+}
+.hd-search:focus-within { border-color: var(--accent); }
+.hd-tabs { display: flex; gap: 6px; }
+.hd-tab, .hd-chip {
+  border: 1px solid var(--border); background: var(--surface); color: var(--text-secondary, var(--muted));
+  border-radius: 999px; padding: 8px 14px; font: inherit; font-size: .85rem; font-weight: 600; cursor: pointer;
+  white-space: nowrap; transition: border-color .15s, background .15s, color .15s;
+}
+.hd-tab:hover, .hd-chip:hover { border-color: var(--accent); color: var(--text); }
+.hd-tab.is-active, .hd-chip.is-active { background: var(--accent); border-color: var(--accent); color: var(--accent-ink, #fff); }
+.hd-sort {
+  background: var(--surface); border: 1px solid var(--border); color: var(--text); border-radius: 12px;
+  padding: 9px 10px; font: inherit; font-size: .85rem;
+}
+.hd-chips { display: flex; gap: 8px; overflow-x: auto; padding: 4px 0 12px; scrollbar-width: none; }
+.hd-chips::-webkit-scrollbar { display: none; }
+.hd-count { color: var(--muted); font-size: .8rem; margin: 0 0 10px; }
+.hd-pager { display: flex; flex-wrap: wrap; gap: 6px; justify-content: center; margin: 22px 0 8px; }
+.hd-pager button {
+  min-width: 40px; height: 38px; padding: 0 10px; border-radius: 10px; border: 1px solid var(--border);
+  background: var(--surface); color: var(--text); font: inherit; font-weight: 600; cursor: pointer;
+}
+.hd-pager button:hover { border-color: var(--accent); }
+.hd-pager button.is-active { background: var(--accent); border-color: var(--accent); color: var(--accent-ink, #fff); }
+.hd-pager button:disabled { opacity: .4; cursor: default; }
+.hd-badge {
+  position: absolute; top: 6px; left: 6px; z-index: 2; background: rgba(0,0,0,.72); color: #fff;
+  font-size: .62rem; font-weight: 800; letter-spacing: .04em; padding: 3px 7px; border-radius: 6px; text-transform: uppercase;
+}
+.hd-rate {
+  position: absolute; top: 6px; right: 6px; z-index: 2; background: var(--gold, #e8b84a); color: #111;
+  font-size: .68rem; font-weight: 800; padding: 3px 7px; border-radius: 6px;
+}
+
+/* ---------- watch page ---------- */
+.hd-player {
+  position: relative; width: 100%; aspect-ratio: 16 / 9; background: #000;
+  border-radius: var(--radius-lg); overflow: hidden; box-shadow: var(--shadow-lg);
+}
+.hd-player iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; background: #000; }
+.hd-start {
+  position: absolute; inset: 0; z-index: 2; display: flex; align-items: center; justify-content: center;
+  background-size: cover; background-position: center; cursor: pointer;
+}
+.hd-start-shade { position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,.35), rgba(0,0,0,.7)); }
+.hd-bigplay {
+  position: relative; width: 74px; height: 74px; border-radius: 50%; border: 0; cursor: pointer;
+  background: var(--accent); color: #fff; display: grid; place-items: center;
+  box-shadow: 0 10px 30px rgba(0,0,0,.5); transition: transform .15s;
+}
+.hd-start:hover .hd-bigplay { transform: scale(1.07); }
+.hd-start-label {
+  position: absolute; left: 0; right: 0; bottom: 14px; text-align: center; color: #fff;
+  font-weight: 700; font-size: .95rem; text-shadow: 0 2px 8px rgba(0,0,0,.8); z-index: 2;
+}
+.hd-ctl-block { margin-top: 16px; display: flex; flex-direction: column; gap: 14px; }
+.hd-ctl-label { font-size: .72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 8px; }
+.hd-chip-row { display: flex; flex-wrap: wrap; gap: 8px; }
+.hd-step { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.hd-step input {
+  width: 74px; text-align: center; background: var(--surface); border: 1px solid var(--border); color: var(--text);
+  border-radius: 10px; padding: 9px 6px; font: inherit; font-weight: 700;
+}
+.hd-note { font-size: .8rem; color: var(--muted); line-height: 1.5; margin: 0; }
+.hd-util { display: flex; gap: 8px; flex-wrap: wrap; }
+.hd-person { font-size: .86rem; color: var(--text-secondary, var(--muted)); line-height: 1.55; margin: 8px 0 0; }
+.hd-person b { color: var(--text); }
+@media (max-width: 480px) {
+  .hd-bigplay { width: 60px; height: 60px; }
+  .hd-tab, .hd-chip { padding: 7px 12px; }
+}
+
+/* ---------- recently watched ---------- */
+.rw-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.rw-clear {
+  border: 1px solid var(--border); background: var(--surface); color: var(--muted); border-radius: 999px;
+  padding: 7px 14px; font: inherit; font-size: .8rem; font-weight: 600; cursor: pointer;
+}
+.rw-clear:hover { border-color: var(--accent); color: var(--text); }
+.rw-chip {
+  position: absolute; left: 6px; bottom: 6px; z-index: 2; background: var(--accent); color: #fff;
+  font-size: .64rem; font-weight: 800; padding: 3px 7px; border-radius: 6px; letter-spacing: .03em;
+}
+.rw-x {
+  position: absolute; top: 6px; right: 6px; z-index: 3; width: 26px; height: 26px; border-radius: 50%; border: 0;
+  background: rgba(0,0,0,.65); color: #fff; font-size: 16px; line-height: 1; cursor: pointer;
+}
+.rw-x:hover { background: var(--accent); }
+.rw-row { margin: 0 0 18px; }
+.rw-row .section-head { display: flex; align-items: center; justify-content: space-between; margin: 0 0 8px; }
+.rw-scroller { display: flex; gap: 10px; overflow-x: auto; scrollbar-width: none; padding-bottom: 4px; }
+.rw-scroller::-webkit-scrollbar { display: none; }
+.rw-scroller .card { flex: 0 0 124px; width: 124px; position: relative; }
+
+/* ---------- player buttons: fullscreen / wide / lights ---------- */
+.hd-util .wp-btn.is-on { border-color: var(--accent); color: var(--accent); }
+.hd-fsexit {
+  position: absolute; top: 10px; right: 10px; z-index: 5; border: 0; border-radius: 999px; padding: 8px 14px;
+  background: rgba(0,0,0,.7); color: #fff; font: inherit; font-weight: 700; cursor: pointer;
+}
+.hd-fsexit[hidden] { display: none; }
+.hd-fakefs { position: fixed !important; inset: 0; z-index: 9999; width: 100vw; height: 100dvh; aspect-ratio: auto; border-radius: 0; }
+.hd-noscroll { overflow: hidden; }
+.hd-player:fullscreen { border-radius: 0; aspect-ratio: auto; }
+.hd-player:-webkit-full-screen { border-radius: 0; aspect-ratio: auto; }
+
+/* wide: the player uses the full screen width */
+.hd-wide .hd-player { width: 100vw; margin-left: calc(50% - 50vw); border-radius: 0; }
+
+/* lights off: everything dims, the player stays bright */
+.hd-dim { position: fixed; inset: 0; z-index: 40; background: rgba(0,0,0,.9); opacity: 0; pointer-events: none; transition: opacity .25s; }
+.hd-lights-off .hd-dim { opacity: 1; pointer-events: auto; }
+.hd-lights-off .hd-player { position: relative; z-index: 50; }
+.hd-lights-off .hd-util { position: relative; z-index: 50; }
+
+.hd-debug { border: 1px dashed var(--border); border-radius: 14px; padding: 12px; }
+.hd-debug input[type="text"] {
+  background: var(--surface); border: 1px solid var(--border); color: var(--text); border-radius: 10px;
+  padding: 9px 8px; font: inherit;
+}
+.hd-debug code { font-size: .78rem; word-break: break-all; }
+
+/* the poster / start overlay must really disappear once the player runs (display:flex above beats [hidden]) */
+.hd-start[hidden] { display: none !important; }
+.hd-start-shade { pointer-events: none; }

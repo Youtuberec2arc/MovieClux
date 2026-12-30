@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "description": "Provider allowlist for direct media URLs. Add only sources you own or are licensed to distribute.",
+  "providers": [
+    {
+      "id": "existing-workers-direct",
+      "name": "Existing HindiAnimestuff direct links",
+      "type": "direct",
+      "hosts": [
+        "workers.dev"
+      ],
+      "platforms": [
+        "android",
+        "web"
+      ],
+      "enabled": true,
+      "priority": 0
+    }
+  ]
+}

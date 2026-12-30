@@ -1,0 +1,31 @@
+{
+  "hosting": {
+    "target": "hindianimestuff",
+    "public": "output",
+    "ignore": [
+      "firebase.json",
+      "**/.*",
+      "**/node_modules/**"
+    ],
+    "headers": [
+      {
+        "source": "**/assets/@(style|app|search|pagination|page-loader|notifications|tg-popup|favourites-page|player|hd|hd-watch|recent|recent-page).@(js|css)",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "public, max-age=31536000, immutable"
+          }
+        ]
+      },
+      {
+        "source": "/@(app-data|hd-app-data).json",
+        "headers": [
+          {
+            "key": "Cache-Control",
+            "value": "no-cache, must-revalidate"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+
+# generated posters + secrets
+banner-output/
+telegram_config.json
+.env
+
+telegram_token.txt
+telegram_config.json
+__pycache__/
+*.pyc

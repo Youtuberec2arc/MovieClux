@@ -1,0 +1,134 @@
+{
+ "site_name": "HDVB",
+ "items": [
+  {
+   "id": "dhurandhar-2026",
+   "category": "movies",
+   "type": "Movie",
+   "title": "Dhurandhar",
+   "year": "2026",
+   "poster": "https://hdmovieshome.in/uploads/posts/2025-12/1291608_poster_1764955006.jpg",
+   "rating": "4.1",
+   "votes": "40",
+   "genres": [
+    "Drama"
+   ],
+   "industry": [
+    "Bollywood"
+   ],
+   "languages": [
+    "Hindi",
+    "English"
+   ],
+   "quality_tag": "HD",
+   "runtime": "",
+   "release_date": "Feb 11, 2026",
+   "country": "India",
+   "tagline": "धुरंधर: Part Two",
+   "original_title": "धुरंधर: Part Two",
+   "content_rating": "Not Rated",
+   "description": "After the hijacking of IC-814 in 1999 and the Parliament attack in 2001, India’s Intelligence Bureau Chief, Ajay Sanyal devised an indomitable mission to intrude and rupture the terrorist network in Pakistan, by infiltrating the underworld mafia of Karachi. A 20-year-old boy from Punjab, held captive for a revenge crime, is identified by Sanyal to execute his elaborate plan.",
+   "directors": [
+    "Aditya Dhar"
+   ],
+   "cast": [
+    "Ranveer Singh",
+    "Sanjay Dutt",
+    "Akshaye Khanna",
+    "R. Madhavan",
+    "Arjun Rampal",
+    "Sara Arjun",
+    "Rakesh Bedi"
+   ],
+   "imdb": "tt33014583",
+   "player": {
+    "embed": "https://geffe448mik.com/play/tt33014583",
+    "imdb": "tt33014583",
+    "seasons": [],
+    "audios": [
+     "Hindi",
+     "English"
+    ]
+   },
+   "source": "https://hdmovieshome.in/191940-dhurandhar.html",
+   "post_id": "191940",
+   "added": "2026-11-27"
+  },
+  {
+   "id": "game-of-thrones-2011",
+   "category": "series",
+   "type": "TV Series",
+   "title": "Game of Thrones",
+   "year": "2011",
+   "poster": "https://hdmovieshome.in/uploads/posts/2023-03/got2011.jpg",
+   "rating": "6.7",
+   "votes": "644",
+   "genres": [
+    "Action",
+    "Adventure",
+    "Drama"
+   ],
+   "industry": [
+    "Hollywood"
+   ],
+   "languages": [
+    "Hindi"
+   ],
+   "quality_tag": "HD",
+   "runtime": "",
+   "release_date": "Mar 26, 2023",
+   "country": "",
+   "tagline": "Game of Thrones",
+   "original_title": "Game of Thrones",
+   "content_rating": "Not Rated",
+   "description": "The series \"Game of Thrones\" tells about the harsh times of the Middle Ages, but in some other reality. There are no usual changes of seasons. Instead, there is \"summer\", which lasts indefinitely and brings with it peace and quiet, and \"winter\" - terrible periods when cold and night sow terror. Then the \"white walkers\" come - otherworldly creatures that destroy all life. Who they are, no one knows, but winter is coming, and soon the heroes will have to clash with evil. But until this happens, the characters of the series solve their problems. They are overcome by doubts, passions, greed, an irresistible craving for power. The mainland of Westeros is shaking with hostility and intrigue for the throne. Who will take the Iron Throne after the death of King Robert Baratheon? Is his wife the cunning, prudent and cold Cersei Lannister, or perhaps the miraculously surviving children of the deposed king Viserys and Daenerys Targaryen? The struggle is in full swing, the innocent and honest are dying in palace intrigues, but the desired power does not bring happiness...",
+   "directors": [],
+   "cast": [],
+   "imdb": "tt0944947",
+   "player": {
+    "embed": "https://geffe448mik.com/play/tt0944947",
+    "imdb": "tt0944947",
+    "seasons": [
+     {
+      "n": 1,
+      "episodes": 10
+     },
+     {
+      "n": 2,
+      "episodes": 10
+     },
+     {
+      "n": 3,
+      "episodes": 10
+     },
+     {
+      "n": 4,
+      "episodes": 10
+     },
+     {
+      "n": 5,
+      "episodes": 10
+     },
+     {
+      "n": 6,
+      "episodes": 10
+     },
+     {
+      "n": 7,
+      "episodes": 7
+     },
+     {
+      "n": 8,
+      "episodes": 6
+     }
+    ],
+    "audios": [
+     "Hindi"
+    ]
+   },
+   "source": "https://hdmovieshome.in/64617-game-of-thrones.html",
+   "post_id": "64617",
+   "added": "2026-11-27"
+  }
+ ]
+}

@@ -1,0 +1,277 @@
+<script src="https://www.gstatic.com/firebasejs/10.13.2/firebase-app-compat.js"></script>
+<script src="{{ asset_prefix }}assets/mailer.js?v={{ build_version }}"></script>
+<script src="https://www.gstatic.com/firebasejs/10.13.2/firebase-firestore-compat.js"></script>
+<script>
+(function () {
+  var HAC = window.__HAC || {};                       // keys live in assets/<config js>, not in the page source
+  var firebaseConfig = HAC.fb;
+  if (!firebase.apps.length) firebase.initializeApp(firebaseConfig);   // account.js may have created the app already
+  var db = firebase.firestore();
+
+  var EMAILJS_PUBLIC_KEY = (HAC.ej || {}).key;
+  var EMAILJS_SERVICE_ID = (HAC.ej || {}).service;
+  var EMAILJS_TEMPLATE_ID = (HAC.ej || {}).comment;
+
+  var pageId = "{{ item.id }}";
+  var pageTitle = "{{ item.title }}{% if item.season %} {{ item.season }}{% endif %}";
+  var pageUrl = window.location.href;
+  var listEl = document.getElementById("commentList");
+  var headingEl = document.getElementById("commentHeading");
+  var nameEl = document.getElementById("commentName");
+  var textEl = document.getElementById("commentText");
+  var submitBtn = document.getElementById("commentSubmit");
+  var adminBtn = document.getElementById("commentAdminBtn");
+
+  // ---- Admin mode ---------------------------------------------------
+  // Admin = a logged-in account whose e-mail is listed in ADMIN_EMAILS (generate.py). The real protection is the
+  // Firestore rule in firestore.rules (only that e-mail may pin / delete) - this button just shows the controls.
+  // If no admin e-mail is configured yet, the old password prompt still works (the password now lives in the
+  // hidden config file, not in this page).
+  var ADMINS = ((window.__HAC || {}).admins) || [];
+  var LEGACY_PW = ((window.__HAC || {}).adminPw) || "";
+  var isAdmin = !ADMINS.length && sessionStorage.getItem("haAdminOk") === "1";
+
+  function setAdminUI() {
+    adminBtn.textContent = isAdmin ? "Admin mode on" : "Admin";
+    adminBtn.classList.toggle("is-active", isAdmin);
+  }
+  document.addEventListener("ha-auth", function (e) {
+    if (!ADMINS.length) return;
+    var u = e.detail;
+    var was = isAdmin;
+    isAdmin = !!(u && u.email && ADMINS.indexOf(String(u.email).toLowerCase()) !== -1);
+    setAdminUI();
+    if (was !== isAdmin) load();
+  });
+  adminBtn.addEventListener("click", function () {
+    if (ADMINS.length) {                                  // account based
+      if (isAdmin) { var lb = document.getElementById("loginBtn"); if (lb) lb.click(); return; }
+      var lb2 = document.getElementById("loginBtn"); if (lb2) lb2.click();
+      return;
+    }
+    if (isAdmin) {                                        // legacy password mode
+      isAdmin = false; sessionStorage.removeItem("haAdminOk"); setAdminUI(); load(); return;
+    }
+    var pw = prompt("Admin password:");
+    if (pw !== null && pw === LEGACY_PW && LEGACY_PW) {
+      isAdmin = true; sessionStorage.setItem("haAdminOk", "1"); setAdminUI(); load();
+    } else if (pw !== null) {
+      alert("Wrong password.");
+    }
+  });
+  setAdminUI();
+
+  // ---- Likes (one per browser, no login needed) ----------------------
+  var LIKED_KEY = "haLikedComments";
+  function likedSet() {
+    try { return new Set(JSON.parse(localStorage.getItem(LIKED_KEY) || "[]")); }
+    catch (e) { return new Set(); }
+  }
+  function markLiked(id) {
+    var s = likedSet(); s.add(id);
+    localStorage.setItem(LIKED_KEY, JSON.stringify(Array.from(s)));
+  }
+
+  function escapeHtml(s) {
+    return String(s).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;");
+  }
+
+  function timeAgo(date) {
+    if (!date) return "";
+    var diff = Math.floor((Date.now() - date.getTime()) / 1000);
+    if (diff < 60) return "just now";
+    if (diff < 3600) return Math.floor(diff / 60) + "m ago";
+    if (diff < 86400) return Math.floor(diff / 3600) + "h ago";
+    if (diff < 604800) return Math.floor(diff / 86400) + "d ago";
+    return date.toLocaleDateString();
+  }
+
+  function commentRow(d, isReply) {
+    var c = d.data();
+    var id = d.id;
+    var date = c.timestamp && c.timestamp.toDate ? c.timestamp.toDate() : null;
+    var liked = likedSet().has(id);
+    var likes = c.likes || 0;
+    var pinned = !!c.pinned;
+    return (
+      '<div class="comment-item' + (isReply ? ' comment-reply' : '') + (pinned ? ' comment-pinned' : '') + '" data-id="' + id + '">' +
+        (pinned ? '<div class="c-pinned-tag">' + ICO('pin') + ' Pinned</div>' : '') +
+        '<div class="c-name">' + escapeHtml(c.name) + '</div>' +
+        '<div class="c-date">' + escapeHtml(timeAgo(date)) + '</div>' +
+        '<div class="c-text">' + escapeHtml(c.text) + '</div>' +
+        '<div class="c-actions">' +
+          '<button type="button" class="c-like" data-action="like"' + (liked ? ' disabled' : '') + '>' + ICO('heart', liked) + ' <span class="c-like-count">' + likes + '</span></button>' +
+          (!isReply ? '<button type="button" class="c-reply-toggle" data-action="reply-toggle">Reply</button>' : '') +
+          (isAdmin ? '<button type="button" class="c-pin" data-action="pin">' + (pinned ? 'Unpin' : ICO('pin') + ' Pin') + '</button>' : '') +
+          (isAdmin ? '<button type="button" class="c-delete" data-action="delete">' + ICO('trash') + ' Delete</button>' : '') +
+        '</div>' +
+        (!isReply ? '<div class="c-reply-form" hidden><input type="text" class="c-reply-name" placeholder="Name *" maxlength="40"><textarea class="c-reply-text" placeholder="Write a reply…" maxlength="500"></textarea><button type="button" class="c-reply-submit" data-action="reply-submit">Reply</button></div>' : '') +
+        '<div class="c-replies"></div>' +
+      '</div>'
+    );
+  }
+
+  var ICO = function (n, fill) { return '<svg class="ico' + (fill ? ' ico-fill' : '') + '"><use href="#i-' + n + '"></use></svg>'; };
+
+  function render(topLevel, repliesByParent) {
+    headingEl.innerHTML = ICO('chat') + " " + (topLevel.length + Object.keys(repliesByParent).reduce(function (n, k) { return n + repliesByParent[k].length; }, 0)) + " Comments";
+    if (!topLevel.length) {
+      listEl.innerHTML = '<div class="comment-empty">No comments yet — be the first!</div>';
+      return;
+    }
+    // Pinned first, then newest-first.
+    var sorted = topLevel.slice().sort(function (a, b) {
+      var ap = a.data().pinned ? 1 : 0, bp = b.data().pinned ? 1 : 0;
+      if (ap !== bp) return bp - ap;
+      var ta = a.data().timestamp ? a.data().timestamp.toMillis() : 0;
+      var tb = b.data().timestamp ? b.data().timestamp.toMillis() : 0;
+      return tb - ta;
+    });
+    listEl.innerHTML = sorted.map(function (d) { return commentRow(d, false); }).join("");
+
+    sorted.forEach(function (d) {
+      var replies = (repliesByParent[d.id] || []).slice().sort(function (a, b) {
+        var ta = a.data().timestamp ? a.data().timestamp.toMillis() : 0;
+        var tb = b.data().timestamp ? b.data().timestamp.toMillis() : 0;
+        return ta - tb; // replies read oldest -> newest, like a conversation
+      });
+      if (!replies.length) return;
+      var row = listEl.querySelector('.comment-item[data-id="' + d.id + '"] > .c-replies');
+      if (row) row.innerHTML = replies.map(function (r) { return commentRow(r, true); }).join("");
+    });
+  }
+
+  function load() {
+    db.collection("comments")
+      .where("pageId", "==", pageId)
+      .limit(200)
+      .get()
+      .then(function (snap) {
+        var topLevel = [];
+        var repliesByParent = {};
+        snap.docs.forEach(function (d) {
+          var parentId = d.data().parentId;
+          if (parentId) {
+            (repliesByParent[parentId] = repliesByParent[parentId] || []).push(d);
+          } else {
+            topLevel.push(d);
+          }
+        });
+        render(topLevel, repliesByParent);
+      })
+      .catch(function (err) {
+        console.error("Comment load failed:", err);
+        listEl.innerHTML = '<div class="comment-empty">Couldn\u2019t load comments right now.</div>';
+      });
+  }
+
+  function postComment(name, text, parentId) {
+    return db.collection("comments").add({
+      pageId: pageId,
+      parentId: parentId || null,
+      name: name.slice(0, 40),
+      text: text.slice(0, 500),
+      pinned: false,
+      likes: 0,
+      timestamp: firebase.firestore.FieldValue.serverTimestamp()
+    }).then(function () {
+      // Email notification is best-effort: if it fails (e.g. offline),
+      // the comment itself is already safely saved in Firestore either way.
+      if (window.HA_MAIL) HA_MAIL.send(EMAILJS_SERVICE_ID, EMAILJS_TEMPLATE_ID, EMAILJS_PUBLIC_KEY, {
+        page_title: pageTitle,
+        page_url: pageUrl,
+        from_name: name,
+        message: (parentId ? "[Reply] " : "") + text
+      }).catch(function (err) {
+        console.error("Comment email notification failed:", err, HA_MAIL.hint(err));
+      });
+    });
+  }
+
+  submitBtn.addEventListener("click", function () {
+    var name = (nameEl.value || "").trim();
+    var text = (textEl.value || "").trim();
+    if (!name) { alert("Please enter your name."); return; }
+    if (!text) { alert("Please write a comment."); return; }
+
+    submitBtn.disabled = true;
+    submitBtn.textContent = "Posting…";
+    postComment(name, text).then(function () {
+      textEl.value = "";
+      submitBtn.disabled = false;
+      submitBtn.textContent = "Post comment";
+      load();
+    }).catch(function (err) {
+      console.error("Comment post failed:", err);
+      alert("Couldn't post your comment. Please try again.");
+      submitBtn.disabled = false;
+      submitBtn.textContent = "Post comment";
+    });
+  });
+
+  // Event delegation for like / reply / pin / delete — comments re-render often.
+  listEl.addEventListener("click", function (ev) {
+    var btn = ev.target.closest("[data-action]");
+    if (!btn) return;
+    var item = ev.target.closest(".comment-item");
+    var id = item && item.getAttribute("data-id");
+    var action = btn.getAttribute("data-action");
+
+    if (action === "like") {
+      if (likedSet().has(id)) return;
+      markLiked(id);
+      btn.disabled = true;
+      btn.innerHTML = ICO('heart', true) + ' <span class="c-like-count">' + (parseInt(btn.querySelector(".c-like-count").textContent, 10) + 1) + '</span>';
+      db.collection("comments").doc(id).update({ likes: firebase.firestore.FieldValue.increment(1) })
+        .catch(function (err) { console.error("Like failed:", err); });
+      return;
+    }
+
+    if (action === "reply-toggle") {
+      var form = item.querySelector(".c-reply-form");
+      form.hidden = !form.hidden;
+      return;
+    }
+
+    if (action === "reply-submit") {
+      var nameI = item.querySelector(".c-reply-name");
+      var textI = item.querySelector(".c-reply-text");
+      var rName = (nameI.value || "").trim();
+      var rText = (textI.value || "").trim();
+      if (!rName) { alert("Please enter your name."); return; }
+      if (!rText) { alert("Please write a reply."); return; }
+      btn.disabled = true;
+      btn.textContent = "Posting…";
+      postComment(rName, rText, id).then(function () {
+        load();
+      }).catch(function (err) {
+        console.error("Reply failed:", err);
+        alert("Couldn't post your reply. Please try again.");
+        btn.disabled = false;
+        btn.textContent = "Reply";
+      });
+      return;
+    }
+
+    if (action === "pin") {
+      if (!isAdmin) return;
+      var nowPinned = item.classList.contains("comment-pinned");
+      db.collection("comments").doc(id).update({ pinned: !nowPinned })
+        .then(load)
+        .catch(function (err) { console.error("Pin failed:", err); alert("Couldn't update pin."); });
+      return;
+    }
+
+    if (action === "delete") {
+      if (!isAdmin) return;
+      if (!confirm("Delete this comment?")) return;
+      db.collection("comments").doc(id).delete()
+        .then(load)
+        .catch(function (err) { console.error("Delete failed:", err); alert("Couldn't delete."); });
+      return;
+    }
+  });
+
+  load();
+})();
+</script>

@@ -1,0 +1,18 @@
+{% extends "base.html" %}
+{% block title %}{{ site_name }} — Recently Watched{% endblock %}
+{% block head_extra %}<link rel="stylesheet" href="{{ asset_prefix }}assets/hd.css?v={{ build_version }}"><meta name="robots" content="noindex">{% endblock %}
+{% block content %}
+<div class="page-title rw-head">
+  <div>
+    <h1>Recently Watched</h1>
+    <p id="rwSub">Pick up where you left off. <a href="#" id="rwLoginLink">Log in</a> to keep it synced on all your devices.</p>
+  </div>
+  <button type="button" class="rw-clear" id="rwClear" style="display:none">Clear all</button>
+</div>
+<div class="grid" id="rwGrid"></div>
+<p class="empty-msg" id="rwEmpty" style="display:none;">Nothing here yet — start watching any anime, movie or series and it will show up here automatically.</p>
+{% endblock %}
+{% block scripts %}
+<script src="{{ asset_prefix }}assets/{{ hd_data_js }}?v={{ build_version }}"></script>
+<script src="{{ asset_prefix }}assets/recent-page.js?v={{ build_version }}"></script>
+{% endblock %}

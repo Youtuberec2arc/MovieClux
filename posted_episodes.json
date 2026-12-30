@@ -1,0 +1,1565 @@
+{
+ "created": "2026-11-19T05:50:00.505Z",
+ "items": {
+  "devils-crest-s1": {
+   "max": 5,
+   "ongoing": true
+  },
+  "a-wild-last-boss-appeared-s2": {
+   "max": 7,
+   "ongoing": true
+  },
+  "firefly-wedding-s1": {
+   "max": 5,
+   "ongoing": true
+  },
+  "the-apothecary-diaries-s3": {
+   "max": 6,
+   "ongoing": true
+  },
+  "ameku-m-d-doctor-detective-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "the-detective-is-already-dead-s2": {
+   "max": 5,
+   "ongoing": true
+  },
+  "psyren-s1": {
+   "max": 4,
+   "ongoing": true
+  },
+  "even-though-i-m-a-super-timid-noble-girl-i-accepted-the-bet--s1": {
+   "max": 5,
+   "ongoing": true
+  },
+  "dragon-ball-super-beerus-s1": {
+   "max": 3,
+   "ongoing": true
+  },
+  "jojo-s-bizarre-adventure-season-6-steel-ball-run-s6": {
+   "max": 11,
+   "ongoing": false
+  },
+  "jojo-s-bizarre-adventure-s4": {
+   "max": 39,
+   "ongoing": false
+  },
+  "naruto-shippuden-s17": {
+   "max": 372,
+   "ongoing": false
+  },
+  "naruto-shippuden-s18": {
+   "max": 390,
+   "ongoing": false
+  },
+  "overgeared-s1": {
+   "max": 9,
+   "ongoing": true
+  },
+  "black-torch-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "the-seven-knights-of-the-marronnier-kingdom-s1": {
+   "max": 9,
+   "ongoing": true
+  },
+  "black-clover-s1": {
+   "max": 51,
+   "ongoing": false
+  },
+  "the-frontier-lord-begins-with-zero-subjects-s1": {
+   "max": 11,
+   "ongoing": true
+  },
+  "as-a-reincarnated-aristocrat-i-ll-use-my-appraisal-skill-to--s3": {
+   "max": 7,
+   "ongoing": true
+  },
+  "liar-game-s1": {
+   "max": 26,
+   "ongoing": false
+  },
+  "the-drops-of-god-s1": {
+   "max": 12,
+   "ongoing": true
+  },
+  "smoking-behind-the-supermarket-with-you-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "the-first-order-s1": {
+   "max": 16,
+   "ongoing": true
+  },
+  "cinderella-chef-s2": {
+   "max": 12,
+   "ongoing": false
+  },
+  "cinderella-chef-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "a-mortal-s-journey-s1": {
+   "max": 21,
+   "ongoing": true
+  },
+  "kuroko-s-basketball-s1": {
+   "max": 25,
+   "ongoing": true
+  },
+  "black-clover-s2": {
+   "max": 52,
+   "ongoing": false
+  },
+  "mushoku-tensei-jobless-reincarnation-s3": {
+   "max": 14,
+   "ongoing": false
+  },
+  "tomb-raider-king-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "hanaori-san-still-wants-to-fight-in-the-next-life-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "i-became-a-legend-after-my-10-year-long-last-stand-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "the-elusive-samurai-s2": {
+   "max": 12,
+   "ongoing": false
+  },
+  "chainsmoker-cat-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "trapped-in-a-dating-sim-s2": {
+   "max": 12,
+   "ongoing": false
+  },
+  "the-laid-off-cheat-granting-mage-enjoys-a-second-lease-on-li-s1": {
+   "max": 8,
+   "ongoing": true
+  },
+  "first-dragon-yuan-long-s1": {
+   "max": 16,
+   "ongoing": false
+  },
+  "blue-box-s2": {
+   "max": 8,
+   "ongoing": true
+  },
+  "ranma-1-2-2024-s3": {
+   "max": 9,
+   "ongoing": true
+  },
+  "grand-blue-dreaming-s3": {
+   "max": 12,
+   "ongoing": false
+  },
+  "black-butler-season-5-emerald-witch-arc-s5": {
+   "max": 13,
+   "ongoing": false
+  },
+  "baki-s1": {
+   "max": 26,
+   "ongoing": false
+  },
+  "the-case-study-of-vanitas-s1": {
+   "max": 24,
+   "ongoing": false
+  },
+  "radiant-s1": {
+   "max": 21,
+   "ongoing": false
+  },
+  "radiant-s2": {
+   "max": 21,
+   "ongoing": false
+  },
+  "a-gatherer-s-adventure-in-isekai-s1": {
+   "max": 12,
+   "ongoing": true
+  },
+  "i-was-reincarnated-as-the-7th-prince-s1": {
+   "max": 12,
+   "ongoing": true
+  },
+  "i-was-reincarnated-as-the-7th-prince-so-i-can-take-my-time-p-s2": {
+   "max": 12,
+   "ongoing": false
+  },
+  "i-m-standing-on-a-million-lives-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "i-m-standing-on-a-million-lives-s2": {
+   "max": 12,
+   "ongoing": false
+  },
+  "kunon-the-sorcerer-can-see-s1": {
+   "max": 13,
+   "ongoing": false
+  },
+  "mobile-suit-gundam-gquuuuuux-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "a-couple-of-cuckoos-s2": {
+   "max": 12,
+   "ongoing": false
+  },
+  "heroines-run-the-show-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "jack-of-all-trades-party-of-none-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "tamon-s-b-side-s1": {
+   "max": 13,
+   "ongoing": true
+  },
+  "kaguya-sama-love-is-war-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "let-s-play-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "summer-time-rendering-s1": {
+   "max": 25,
+   "ongoing": false
+  },
+  "may-i-ask-for-one-final-thing-s1": {
+   "max": 13,
+   "ongoing": false
+  },
+  "mechanical-marie-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "my-clueless-first-friend-s1": {
+   "max": 13,
+   "ongoing": false
+  },
+  "roll-over-and-die-i-will-fight-for-an-ordinary-life-with-my-love-and-cursed-sword-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "the-gorilla-god-s-go-to-girl-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "the-shiunji-family-children-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "with-you-our-love-will-make-it-through-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "you-and-i-are-polar-opposites-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "your-lie-in-april-s1": {
+   "max": 22,
+   "ongoing": false
+  },
+  "re-monster-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "the-great-cleric-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "gintama-s1": {
+   "max": 51,
+   "ongoing": false
+  },
+  "baki-s2": {
+   "max": 13,
+   "ongoing": true
+  },
+  "the-unaware-atelier-meister-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "tsukimichi-moonlit-fantasy-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "tsukimichi-moonlit-fantasy-s2": {
+   "max": 25,
+   "ongoing": false
+  },
+  "wind-breaker-s1": {
+   "max": 13,
+   "ongoing": false
+  },
+  "wind-breaker-s2": {
+   "max": 12,
+   "ongoing": false
+  },
+  "dandadan-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "dandadan-s2": {
+   "max": 12,
+   "ongoing": false
+  },
+  "the-rising-of-the-shield-hero-s1": {
+   "max": 25,
+   "ongoing": false
+  },
+  "the-rising-of-the-shield-hero-s2": {
+   "max": 13,
+   "ongoing": false
+  },
+  "the-rising-of-the-shield-hero-s3": {
+   "max": 12,
+   "ongoing": false
+  },
+  "the-rising-of-the-shield-hero-s4": {
+   "max": 12,
+   "ongoing": false
+  },
+  "fire-force-s1": {
+   "max": 24,
+   "ongoing": false
+  },
+  "fire-force-s2": {
+   "max": 24,
+   "ongoing": false
+  },
+  "fire-force-s3": {
+   "max": 25,
+   "ongoing": false
+  },
+  "frieren-s1": {
+   "max": 28,
+   "ongoing": false
+  },
+  "frieren-s2": {
+   "max": 10,
+   "ongoing": false
+  },
+  "girls-frontline-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "i-parry-everything-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "jojo-s1": {
+   "max": 26,
+   "ongoing": false
+  },
+  "kaiju-no-8-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "kaiju-no-8-s2": {
+   "max": 13,
+   "ongoing": false
+  },
+  "mf-ghost-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "robotics-notes-s1": {
+   "max": 22,
+   "ongoing": false
+  },
+  "teogonia-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "fairy-tail-s1": {
+   "max": 48,
+   "ongoing": false
+  },
+  "fairy-tail-s2": {
+   "max": 48,
+   "ongoing": true
+  },
+  "fairy-tail-s3": {
+   "max": 28,
+   "ongoing": false
+  },
+  "a-misanthrope-teaches-a-class-for-demi-humans-s1": {
+   "max": 13,
+   "ongoing": false
+  },
+  "a-wild-last-boss-appeared-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "bofuri-i-don-t-want-to-get-hurt-so-i-ll-max-out-my-defense-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "bofuri-i-don-t-want-to-get-hurt-so-i-ll-max-out-my-defense-s2": {
+   "max": 12,
+   "ongoing": false
+  },
+  "cells-at-work-s2": {
+   "max": 8,
+   "ongoing": true
+  },
+  "dandelion-s1": {
+   "max": 7,
+   "ongoing": false
+  },
+  "gachiakuta-s1": {
+   "max": 24,
+   "ongoing": false
+  },
+  "goblin-slayer-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "i-left-my-a-rank-party-to-help-my-former-students-reach-the-dungeon-depths-s1": {
+   "max": 24,
+   "ongoing": false
+  },
+  "i-ve-been-killing-slimes-for-300-years-and-maxed-out-my-level-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "i-ve-been-killing-slimes-for-300-years-and-maxed-out-my-level-s2": {
+   "max": 12,
+   "ongoing": false
+  },
+  "let-this-grieving-soul-retire-s2": {
+   "max": 11,
+   "ongoing": true
+  },
+  "leviathan-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "new-saga-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "paradox-live-the-animation-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "ragna-crimson-s1": {
+   "max": 24,
+   "ongoing": false
+  },
+  "reborn-to-master-the-blade-from-hero-king-to-extraordinary-squire-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "takopi-s-original-sin-s1": {
+   "max": 6,
+   "ongoing": true
+  },
+  "tatsuki-fujimoto-17-26-s1": {
+   "max": 8,
+   "ongoing": false
+  },
+  "the-mighty-nein-s1": {
+   "max": 8,
+   "ongoing": false
+  },
+  "to-be-hero-x-s1": {
+   "max": 24,
+   "ongoing": false
+  },
+  "tokyo-24th-ward-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "ultraviolet-code-044-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "welcome-to-the-outcast-s-restaurant-s1": {
+   "max": 12,
+   "ongoing": true
+  },
+  "yaiba-samurai-legend-s1": {
+   "max": 24,
+   "ongoing": false
+  },
+  "fairy-tail-s4": {
+   "max": 25,
+   "ongoing": true
+  },
+  "fairy-tail-s5": {
+   "max": 25,
+   "ongoing": true
+  },
+  "fairy-tail-s6": {
+   "max": 25,
+   "ongoing": true
+  },
+  "fairy-tail-s7": {
+   "max": 90,
+   "ongoing": true
+  },
+  "fairy-tail-s8": {
+   "max": 12,
+   "ongoing": true
+  },
+  "mushoku-tensei-jobless-reincarnation-s1": {
+   "max": 24,
+   "ongoing": false
+  },
+  "mushoku-tensei-jobless-reincarnation-s2": {
+   "max": 24,
+   "ongoing": false
+  },
+  "one-punch-man-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "one-punch-man-season-2": {
+   "max": 12,
+   "ongoing": false
+  },
+  "one-punch-man-s3": {
+   "max": 12,
+   "ongoing": true
+  },
+  "spy-x-family-s1": {
+   "max": 25,
+   "ongoing": false
+  },
+  "spy-x-family-s2": {
+   "max": 12,
+   "ongoing": false
+  },
+  "spy-x-family-s3": {
+   "max": 13,
+   "ongoing": false
+  },
+  "the-daily-life-of-the-immortal-king-s1": {
+   "max": 15,
+   "ongoing": false
+  },
+  "the-daily-life-of-the-immortal-king-s2": {
+   "max": 12,
+   "ongoing": false
+  },
+  "the-daily-life-of-the-immortal-king-s3": {
+   "max": 12,
+   "ongoing": false
+  },
+  "the-daily-life-of-the-immortal-king-s4": {
+   "max": 12,
+   "ongoing": false
+  },
+  "the-daily-life-of-the-immortal-king-s5": {
+   "max": 12,
+   "ongoing": false
+  },
+  "hunter-hunter-s1": {
+   "max": 26,
+   "ongoing": true
+  },
+  "hunter-hunter-2011-s4": {
+   "max": 75,
+   "ongoing": false
+  },
+  "hunter-hunter-2011-s5": {
+   "max": 136,
+   "ongoing": false
+  },
+  "hunter-hunter-s6": {
+   "max": 148,
+   "ongoing": false
+  },
+  "let-this-grieving-soul-retire-s1": {
+   "max": 13,
+   "ongoing": false
+  },
+  "mashle-magic-and-muscles-season-1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "mashle-magic-and-muscles-s2": {
+   "max": 12,
+   "ongoing": false
+  },
+  "the-god-of-high-school-s1": {
+   "max": 13,
+   "ongoing": false
+  },
+  "there-was-a-cute-girl-in-the-hero-s-party-so-i-tried-confess-s1": {
+   "max": 13,
+   "ongoing": false
+  },
+  "tower-of-god-s1": {
+   "max": 13,
+   "ongoing": false
+  },
+  "tower-of-god-s2": {
+   "max": 26,
+   "ongoing": false
+  },
+  "dark-moon-the-blood-altar-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "legend-of-exorcism-s1": {
+   "max": 13,
+   "ongoing": false
+  },
+  "blue-lock-s1": {
+   "max": 24,
+   "ongoing": false
+  },
+  "blue-lock-season-2": {
+   "max": 14,
+   "ongoing": false
+  },
+  "cells-at-work-code-black-s1": {
+   "max": 13,
+   "ongoing": false
+  },
+  "chainsaw-man-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "haikyu-s1": {
+   "max": 25,
+   "ongoing": false
+  },
+  "haikyu-s2": {
+   "max": 25,
+   "ongoing": false
+  },
+  "haikyu-s3": {
+   "max": 10,
+   "ongoing": false
+  },
+  "haikyu-s4": {
+   "max": 25,
+   "ongoing": false
+  },
+  "hana-kimi-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "hana-kimi-s2": {
+   "max": 13,
+   "ongoing": false
+  },
+  "re-zero-starting-life-in-another-world-s1": {
+   "max": 13,
+   "ongoing": true
+  },
+  "re-zero-starting-life-in-another-world-s2": {
+   "max": 25,
+   "ongoing": false
+  },
+  "re-zero-starting-life-in-another-world-season-4-episodes-s4": {
+   "max": 19,
+   "ongoing": false
+  },
+  "trigun-stampede-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "trigun-stargaze-s2": {
+   "max": 12,
+   "ongoing": false
+  },
+  "tojima-wants-to-be-a-kamen-rider-s1": {
+   "max": 24,
+   "ongoing": false
+  },
+  "release-that-witch-s1": {
+   "max": 8,
+   "ongoing": false
+  },
+  "dorohedoro-s1": {
+   "max": 13,
+   "ongoing": false
+  },
+  "baki-dou-the-invincible-samurai-s1": {
+   "max": 25,
+   "ongoing": false
+  },
+  "kamen-rider-gavv-s1": {
+   "max": 50,
+   "ongoing": false
+  },
+  "reborn-as-a-vending-machine-i-now-wander-the-dungeon-season--s2": {
+   "max": 12,
+   "ongoing": true
+  },
+  "reborn-as-a-vending-machine-i-now-wander-the-dungeon-season--s3": {
+   "max": 12,
+   "ongoing": false
+  },
+  "wistoria-wand-and-sword-s2": {
+   "max": 12,
+   "ongoing": false
+  },
+  "watari-kun-s-is-about-to-collapse-s1": {
+   "max": 26,
+   "ongoing": true
+  },
+  "naruto-shippuden-s5": {
+   "max": 112,
+   "ongoing": false
+  },
+  "naruto-shippuden-s7": {
+   "max": 151,
+   "ongoing": false
+  },
+  "naruto-shippuden-s8": {
+   "max": 175,
+   "ongoing": false
+  },
+  "naruto-shippuden-s9": {
+   "max": 196,
+   "ongoing": false
+  },
+  "naruto-shippuden-s10": {
+   "max": 221,
+   "ongoing": false
+  },
+  "naruto-shippuden-s11": {
+   "max": 242,
+   "ongoing": false
+  },
+  "naruto-shippuden-s13": {
+   "max": 295,
+   "ongoing": true
+  },
+  "naruto-shippuden-s14": {
+   "max": 320,
+   "ongoing": false
+  },
+  "naruto-shippuden-s16": {
+   "max": 361,
+   "ongoing": false
+  },
+  "marriagetoxin-s1": {
+   "max": 13,
+   "ongoing": false
+  },
+  "trapped-in-a-dating-sim-s1": {
+   "max": 12,
+   "ongoing": true
+  },
+  "fullmetal-alchemist-brotherhood-s1": {
+   "max": 64,
+   "ongoing": false
+  },
+  "naruto-shippuden-s2": {
+   "max": 54,
+   "ongoing": false
+  },
+  "mob-psycho-100-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "mob-psycho-100-s2": {
+   "max": 14,
+   "ongoing": false
+  },
+  "naruto-shippuden-s1": {
+   "max": 32,
+   "ongoing": false
+  },
+  "food-wars-shokugeki-no-soma-s1": {
+   "max": 25,
+   "ongoing": true
+  },
+  "naruto-shippuden-s3": {
+   "max": 70,
+   "ongoing": false
+  },
+  "demon-slayer-kimetsu-no-yaiba-s1": {
+   "max": 26,
+   "ongoing": false
+  },
+  "naruto-shippuden-s4": {
+   "max": 88,
+   "ongoing": false
+  },
+  "bleach-s1": {
+   "max": 20,
+   "ongoing": true
+  },
+  "the-exiled-heavy-knight-knows-how-to-game-the-system-season--s1": {
+   "max": 19,
+   "ongoing": true
+  },
+  "jaadugar-a-witch-in-mongolia-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "yowayowa-sensei-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "the-elusive-samurai-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "oshi-no-ko-s2": {
+   "max": 13,
+   "ongoing": false
+  },
+  "oshi-no-ko-s3": {
+   "max": 11,
+   "ongoing": false
+  },
+  "clevatess-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "scum-of-the-brave-s1": {
+   "max": 24,
+   "ongoing": false
+  },
+  "arifureta-from-commonplace-to-world-s-strongest-s3": {
+   "max": 16,
+   "ongoing": true
+  },
+  "the-angel-next-door-spoils-me-rotten-s2": {
+   "max": 12,
+   "ongoing": false
+  },
+  "an-observation-log-of-my-fianc-e-who-calls-herself-a-villain-s1": {
+   "max": 12,
+   "ongoing": true
+  },
+  "heaven-officials-blessing-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "my-hero-academia-vigilantes-s1": {
+   "max": 13,
+   "ongoing": false
+  },
+  "my-hero-academia-vigilantes-s2": {
+   "max": 13,
+   "ongoing": false
+  },
+  "sword-of-the-demon-hunter-kijin-gentosho-s1": {
+   "max": 24,
+   "ongoing": false
+  },
+  "farming-life-in-another-world-s2": {
+   "max": 12,
+   "ongoing": false
+  },
+  "snowball-earth-s1": {
+   "max": 13,
+   "ongoing": false
+  },
+  "agents-of-the-four-seasons-dance-of-spring-s1": {
+   "max": 14,
+   "ongoing": false
+  },
+  "the-warrior-princess-and-the-barbaric-king-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "the-beginning-after-the-end-s2": {
+   "max": 12,
+   "ongoing": false
+  },
+  "welcome-to-demon-school-iruma-kun-s1": {
+   "max": 23,
+   "ongoing": false
+  },
+  "welcome-to-demon-school-iruma-kun-s2": {
+   "max": 21,
+   "ongoing": false
+  },
+  "reborn-as-a-vending-machine-i-now-wander-the-dungeon-season--s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "witch-hat-atelier-s1": {
+   "max": 13,
+   "ongoing": false
+  },
+  "the-ramparts-of-ice-s1": {
+   "max": 14,
+   "ongoing": false
+  },
+  "berserk-of-gluttony-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "dead-mount-death-play-s1": {
+   "max": 24,
+   "ongoing": false
+  },
+  "demon-lord-retry-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "grand-blue-dreaming-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "log-horizon-s1": {
+   "max": 25,
+   "ongoing": false
+  },
+  "log-horizon-s2": {
+   "max": 25,
+   "ongoing": false
+  },
+  "magic-maker-how-to-make-magic-in-another-world-season-1-epis-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "rurouni-kenshin-s1": {
+   "max": 24,
+   "ongoing": true
+  },
+  "rurouni-kenshin-kyoto-disturbance-s2": {
+   "max": 24,
+   "ongoing": false
+  },
+  "shangri-la-frontier-s1": {
+   "max": 25,
+   "ongoing": false
+  },
+  "the-summer-hikaru-died-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "farming-life-in-another-world-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "karna-the-guardian-s1": {
+   "max": 13,
+   "ongoing": false
+  },
+  "skeleton-knight-in-another-world-season-1-buray-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "an-adventurer-s-daily-grind-at-age-29-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "the-reincarnation-of-the-strongest-exorcist-in-another-world-s1": {
+   "max": 13,
+   "ongoing": false
+  },
+  "daemons-of-the-shadow-realm-s1": {
+   "max": 24,
+   "ongoing": false
+  },
+  "gantz-2004-s1": {
+   "max": 13,
+   "ongoing": false
+  },
+  "turning-mecard-season-1": {
+   "max": 52,
+   "ongoing": false
+  },
+  "gantz-2004-s2": {
+   "max": 13,
+   "ongoing": false
+  },
+  "devil-may-cry-s2": {
+   "max": 8,
+   "ongoing": false
+  },
+  "blue-box-s1": {
+   "max": 25,
+   "ongoing": false
+  },
+  "the-strongest-magician-in-the-demon-lord-s-army-was-a-human--s1": {
+   "max": 12,
+   "ongoing": true
+  },
+  "my-status-as-an-assassin-obviously-exceeds-the-hero-s-season-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "dr-stone-s3": {
+   "max": 22,
+   "ongoing": false
+  },
+  "campfire-cooking-in-another-world-with-my-absurd-skill-seaso-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "campfire-cooking-in-another-world-with-my-absurd-skill-seaso-s2": {
+   "max": 12,
+   "ongoing": true
+  },
+  "yuri-on-ice-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "code-geass-s1": {
+   "max": 25,
+   "ongoing": true
+  },
+  "viral-hit-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "wistoria-wand-and-sword-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "the-angel-next-door-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "easygoing-territory-defense-by-the-optimistic-lord-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "dr-stone-s1": {
+   "max": 24,
+   "ongoing": false
+  },
+  "dr-stone-s2": {
+   "max": 11,
+   "ongoing": false
+  },
+  "my-dress-up-darling-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "my-dress-up-darling-s2": {
+   "max": 12,
+   "ongoing": false
+  },
+  "oshi-no-ko-s1": {
+   "max": 11,
+   "ongoing": false
+  },
+  "bucchigiri-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "my-happy-marriage-s1": {
+   "max": 13,
+   "ongoing": false
+  },
+  "arifureta-from-commonplace-to-world-s-strongest-s1": {
+   "max": 13,
+   "ongoing": true
+  },
+  "arifureta-from-commonplace-to-world-s-strongest-s2": {
+   "max": 15,
+   "ongoing": true
+  },
+  "solo-leveling-season-1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "solo-leveling-season-2": {
+   "max": 13,
+   "ongoing": false
+  },
+  "i-got-a-cheat-skill-in-another-world-and-became-unrivaled-in-s1": {
+   "max": 13,
+   "ongoing": false
+  },
+  "bye-bye-earth-s2": {
+   "max": 10,
+   "ongoing": false
+  },
+  "ranma-1-2-2024-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "ranma-1-2-s2": {
+   "max": 12,
+   "ongoing": false
+  },
+  "attack-on-titan-s1": {
+   "max": 25,
+   "ongoing": false
+  },
+  "attack-on-titan-s2": {
+   "max": 12,
+   "ongoing": false
+  },
+  "attack-on-titan-s3": {
+   "max": 22,
+   "ongoing": false
+  },
+  "attack-on-titan-season-4": {
+   "max": 28,
+   "ongoing": true
+  },
+  "jujutsu-kaisen-s1": {
+   "max": 18,
+   "ongoing": true
+  },
+  "jujutsu-kaisen-s2": {
+   "max": 23,
+   "ongoing": false
+  },
+  "jujutsu-kaisen-s3": {
+   "max": 12,
+   "ongoing": false
+  },
+  "that-time-i-got-reincarnated-as-a-slime-s1": {
+   "max": 24,
+   "ongoing": false
+  },
+  "that-time-i-got-reincarnated-as-a-slime-s2": {
+   "max": 24,
+   "ongoing": false
+  },
+  "that-time-i-got-reincarnated-as-a-slime-s3": {
+   "max": 24,
+   "ongoing": false
+  },
+  "sword-art-online-s1": {
+   "max": 25,
+   "ongoing": false
+  },
+  "sword-art-online-s2": {
+   "max": 24,
+   "ongoing": false
+  },
+  "the-world-s-finest-assassin-gets-reincarnated-in-another-wor-s1": {
+   "max": 12,
+   "ongoing": true
+  },
+  "that-time-i-got-reincarnated-as-a-slime-s4": {
+   "max": 24,
+   "ongoing": false
+  },
+  "vinland-saga-s1": {
+   "max": 24,
+   "ongoing": false
+  },
+  "vinland-saga-s2": {
+   "max": 24,
+   "ongoing": false
+  },
+  "the-legend-of-vox-machina-s4": {
+   "max": 12,
+   "ongoing": false
+  },
+  "classroom-of-the-elite-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "classroom-of-the-elite-s2": {
+   "max": 13,
+   "ongoing": false
+  },
+  "classroom-of-the-elite-s3": {
+   "max": 13,
+   "ongoing": false
+  },
+  "lord-of-mysteries-s1": {
+   "max": 13,
+   "ongoing": false
+  },
+  "devil-may-cry-s1": {
+   "max": 8,
+   "ongoing": true
+  },
+  "sentenced-to-be-a-hero-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "grand-blue-dreaming-s2": {
+   "max": 12,
+   "ongoing": false
+  },
+  "tokyo-ghoul-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "tokyo-ghoul-s2": {
+   "max": 12,
+   "ongoing": true
+  },
+  "tokyo-ghoul-re-s3": {
+   "max": 24,
+   "ongoing": true
+  },
+  "cinderella-chef-s3": {
+   "max": 12,
+   "ongoing": false
+  },
+  "konosuba-s1": {
+   "max": 10,
+   "ongoing": false
+  },
+  "the-ramparts-of-ice-s2": {
+   "max": 9,
+   "ongoing": true
+  },
+  "the-iceblade-sorcerer-shall-rule-the-world-s2": {
+   "max": 5,
+   "ongoing": true
+  },
+  "thunder-3-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "clevatess-s2": {
+   "max": 13,
+   "ongoing": false
+  },
+  "sparks-of-tomorrow-s1": {
+   "max": 13,
+   "ongoing": false
+  },
+  "bob-the-builder-s1": {
+   "max": 13,
+   "ongoing": false
+  },
+  "konosuba-god-s-blessing-on-this-wonderful-world-s3": {
+   "max": 11,
+   "ongoing": true
+  },
+  "konosuba-an-explosion-on-this-wonderful-world-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "konosuba-god-s-blessing-on-this-wonderful-world-s2": {
+   "max": 10,
+   "ongoing": true
+  },
+  "mob-psycho-100-s3": {
+   "max": 12,
+   "ongoing": false
+  },
+  "jurassic-world-chaos-theory-s4": {
+   "max": 9,
+   "ongoing": true
+  },
+  "jurassic-world-chaos-theory-s3": {
+   "max": 10,
+   "ongoing": false
+  },
+  "eren-the-southpaw-s1": {
+   "max": 13,
+   "ongoing": false
+  },
+  "my-hero-academia-s8": {
+   "max": 12,
+   "ongoing": false
+  },
+  "captain-tsubasa-2018-s1": {
+   "max": 52,
+   "ongoing": false
+  },
+  "nippon-sangoku-the-three-nations-of-the-crimson-sun-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "dorohedoro-s2": {
+   "max": 11,
+   "ongoing": false
+  },
+  "one-piece-season-22-egghead-arc-s22": {
+   "max": 1155,
+   "ongoing": false
+  },
+  "fullmetal-alchemist-2003-s1": {
+   "max": 51,
+   "ongoing": true
+  },
+  "chimpui-1989": {
+   "max": 48,
+   "ongoing": false
+  },
+  "invincible-s4": {
+   "max": 8,
+   "ongoing": false
+  },
+  "the-bad-guys-the-series-s2": {
+   "max": 10,
+   "ongoing": false
+  },
+  "terror-in-resonance-s1": {
+   "max": 11,
+   "ongoing": false
+  },
+  "bleach-s3": {
+   "max": 51,
+   "ongoing": false
+  },
+  "bleach-s2": {
+   "max": 41,
+   "ongoing": false
+  },
+  "theatre-of-darkness-yamishibai-s1": {
+   "max": 13,
+   "ongoing": false
+  },
+  "death-note-s1": {
+   "max": 37,
+   "ongoing": false
+  },
+  "cells-at-work-s1": {
+   "max": 14,
+   "ongoing": false
+  },
+  "suicide-squad-isekai-s1": {
+   "max": 10,
+   "ongoing": false
+  },
+  "food-wars-shokugeki-no-soma-s5": {
+   "max": 13,
+   "ongoing": true
+  },
+  "food-wars-shokugeki-no-soma-s4": {
+   "max": 12,
+   "ongoing": true
+  },
+  "bat-fam-s1": {
+   "max": 10,
+   "ongoing": true
+  },
+  "hazbin-hotel-s2": {
+   "max": 8,
+   "ongoing": false
+  },
+  "hazbin-hotel-s1": {
+   "max": 8,
+   "ongoing": false
+  },
+  "food-wars-shokugeki-no-soma-s3": {
+   "max": 24,
+   "ongoing": true
+  },
+  "mech-x4-s1": {
+   "max": 16,
+   "ongoing": true
+  },
+  "food-wars-shokugeki-no-soma-s2": {
+   "max": 13,
+   "ongoing": true
+  },
+  "shinchan-spin-off-season-2-toy-wars-s2": {
+   "max": 13,
+   "ongoing": false
+  },
+  "splinter-cell-deathwatch-s1": {
+   "max": 8,
+   "ongoing": false
+  },
+  "shinchan-spin-off-season-1-alien-vs-shinnosuke-s1": {
+   "max": 13,
+   "ongoing": false
+  },
+  "after-school-dice-club-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "shoot-goal-to-the-future-s1": {
+   "max": 13,
+   "ongoing": false
+  },
+  "sausage-party-foodtopia-s2": {
+   "max": 8,
+   "ongoing": false
+  },
+  "dekin-no-mogura-the-earthbound-mole-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "even-given-the-worthless-appraiser-class-i-m-actually-the-st-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "wolf-king-s2": {
+   "max": 8,
+   "ongoing": false
+  },
+  "pok-mon-concierge-s1": {
+   "max": 8,
+   "ongoing": true
+  },
+  "my-hero-academia-s7": {
+   "max": 21,
+   "ongoing": false
+  },
+  "the-apothecary-diaries-s2": {
+   "max": 24,
+   "ongoing": false
+  },
+  "catch-me-at-the-ballpark-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "once-upon-a-witch-s-death-s1": {
+   "max": 12,
+   "ongoing": true
+  },
+  "ghost-in-the-shell-stand-alone-complex-2nd-gig-s2": {
+   "max": 26,
+   "ongoing": false
+  },
+  "ghost-in-the-shell-stand-alone-complex-s1": {
+   "max": 26,
+   "ongoing": false
+  },
+  "blood-of-zeus-s3": {
+   "max": 8,
+   "ongoing": false
+  },
+  "murder-drones-s1": {
+   "max": 8,
+   "ongoing": false
+  },
+  "as-a-reincarnated-aristocrat-i-ll-use-my-appraisal-skill-to--s2": {
+   "max": 12,
+   "ongoing": false
+  },
+  "yu-gi-oh-zexal-s1": {
+   "max": 16,
+   "ongoing": true
+  },
+  "wolf-king-s1": {
+   "max": 8,
+   "ongoing": true
+  },
+  "the-legend-of-vox-machina-s3": {
+   "max": 12,
+   "ongoing": false
+  },
+  "jurassic-world-chaos-theory-s2": {
+   "max": 10,
+   "ongoing": false
+  },
+  "idaten-jump-2005-s1": {
+   "max": 52,
+   "ongoing": false
+  },
+  "why-raeliana-ended-up-at-the-duke-s-mansion-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "my-hero-academia-s6": {
+   "max": 25,
+   "ongoing": false
+  },
+  "ultimate-spider-man-season-3-web-warriors-s3": {
+   "max": 26,
+   "ongoing": false
+  },
+  "ultimate-spider-man-s2": {
+   "max": 26,
+   "ongoing": false
+  },
+  "ultimate-spider-man-s1": {
+   "max": 26,
+   "ongoing": false
+  },
+  "bakugan-battle-planet-s1": {
+   "max": 28,
+   "ongoing": false
+  },
+  "demon-slayer-kimetsu-no-yaiba-season-4-hashira-training-arc-s4": {
+   "max": 11,
+   "ongoing": false
+  },
+  "bass-x-machina-s1": {
+   "max": 6,
+   "ongoing": false
+  },
+  "guin-saga-s1": {
+   "max": 26,
+   "ongoing": false
+  },
+  "valkyria-chronicles-senjou-no-valkyria-s1": {
+   "max": 26,
+   "ongoing": true
+  },
+  "avatar-the-last-airbender-s3": {
+   "max": 21,
+   "ongoing": false
+  },
+  "fool-night-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "love-unseen-beneath-the-clear-night-sky-s1": {
+   "max": 1,
+   "ongoing": true
+  },
+  "chitose-is-in-the-ramune-bottle-s1": {
+   "max": 13,
+   "ongoing": false
+  },
+  "gals-cant-be-kind-to-otaku-s1": {
+   "max": 12,
+   "ongoing": false
+  },
+  "stranger-things-tales-from-85-s1": {
+   "max": 10,
+   "ongoing": false
+  },
+  "stranger-things-tales-from-85-s2": {
+   "max": 8,
+   "ongoing": false
+  },
+  "loki-s1": {
+   "max": 6,
+   "ongoing": true
+  },
+  "loki-s2": {
+   "max": 6,
+   "ongoing": true
+  },
+  "jurassic-world-camp-cretaceous-s1": {
+   "max": 8,
+   "ongoing": false
+  },
+  "jurassic-world-camp-cretaceous-s2": {
+   "max": 8,
+   "ongoing": false
+  },
+  "jurassic-world-camp-cretaceous-s3": {
+   "max": 10,
+   "ongoing": false
+  },
+  "jurassic-world-camp-cretaceous-s4": {
+   "max": 11,
+   "ongoing": false
+  },
+  "jurassic-world-camp-cretaceous-s5": {
+   "max": 12,
+   "ongoing": false
+  },
+  "the-legend-of-korra-s2": {
+   "max": 14,
+   "ongoing": true
+  },
+  "the-legend-of-korra-s3": {
+   "max": 13,
+   "ongoing": true
+  },
+  "the-legend-of-korra-s4": {
+   "max": 13,
+   "ongoing": true
+  }
+ }
+}

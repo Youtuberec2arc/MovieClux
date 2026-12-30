@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- bold "H": two glossy pillars, the crossbar is a play button -->
+    <path android:pathData="M34,30h6a3,3 0 0 1 3,3v42a3,3 0 0 1 -3,3h-6a3,3 0 0 1 -3,-3v-42a3,3 0 0 1 3,-3z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="30" android:endX="0" android:endY="78">
+                <item android:offset="0" android:color="#FFFF8A5C" />
+                <item android:offset="1" android:color="#FFE0305A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M68,30h6a3,3 0 0 1 3,3v42a3,3 0 0 1 -3,3h-6a3,3 0 0 1 -3,-3v-42a3,3 0 0 1 3,-3z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="linear" android:startX="0" android:startY="30" android:endX="0" android:endY="78">
+                <item android:offset="0" android:color="#FFFF8A5C" />
+                <item android:offset="1" android:color="#FFE0305A" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:fillColor="#40FFFFFF" android:pathData="M35,30h-1a3,3 0 0 0 -3,3v42a3,3 0 0 0 3,3h1z" />
+    <path android:fillColor="#40FFFFFF" android:pathData="M69,30h-1a3,3 0 0 0 -3,3v42a3,3 0 0 0 3,3h1z" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="3"
+        android:strokeLineJoin="round"
+        android:pathData="M47,40L47,68L62,54z" />
+</vector>

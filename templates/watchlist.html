@@ -1,0 +1,6 @@
+{% extends "base.html" %}
+{% block title %}{{ site_name }} — Recently Watched{% endblock %}
+{% block head_extra %}<meta http-equiv="refresh" content="0; url={{ root_prefix }}recent.html"><meta name="robots" content="noindex">{% endblock %}
+{% block content %}
+<div class="page-title"><h1>Recently Watched</h1><p>The Watchlist is now <a href="{{ root_prefix }}recent.html">Recently Watched</a>. Redirecting…</p></div>
+{% endblock %}

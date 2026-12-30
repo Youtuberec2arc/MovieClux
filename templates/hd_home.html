@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+{% block title %}HD Movies &amp; Series — {{ site_name }}{% endblock %}
+{% block head_extra %}<link rel="stylesheet" href="{{ asset_prefix }}assets/hd.css?v={{ build_version }}">{% endblock %}
+{% block content %}
+<div class="page-title">
+  <h1>HD Movies &amp; Series</h1>
+  <p>Hindi dubbed movies and TV series — watch online in HD.</p>
+</div>
+
+<div class="hd-toolbar">
+  <label class="hd-search">
+    <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="2" fill="none"/><path d="M21 21l-4.3-4.3" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+    <input type="search" id="hdQ" placeholder="Search movies &amp; series…" autocomplete="off" autocapitalize="off" spellcheck="false" maxlength="100">
+  </label>
+  <div class="hd-tabs" id="hdTabs">
+    <button type="button" class="hd-tab is-active" data-t="">All</button>
+    <button type="button" class="hd-tab" data-t="movies">Movies</button>
+    <button type="button" class="hd-tab" data-t="series">Series</button>
+  </div>
+  <select class="hd-sort" id="hdSort" aria-label="Sort">
+    <option value="new">Newest added</option>
+    <option value="rating">Top rated</option>
+    <option value="az">A – Z</option>
+  </select>
+</div>
+<div class="hd-chips" id="hdGenres"></div>
+<p class="hd-count" id="hdCount"></p>
+<div class="grid" id="hdGrid" data-per="{{ hd_per_page }}"></div>
+<p class="empty-msg" id="hdEmpty" hidden>No titles found.</p>
+<div class="hd-pager" id="hdPager"></div>
+{% endblock %}
+{% block scripts %}
+<script src="{{ asset_prefix }}assets/{{ hd_data_js }}?v={{ build_version }}"></script>
+<script src="{{ asset_prefix }}assets/hd.js?v={{ build_version }}"></script>
+{% endblock %}

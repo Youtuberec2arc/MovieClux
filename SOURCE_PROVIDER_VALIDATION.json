@@ -1,0 +1,27 @@
+{
+  "project": "HindiAnimestuff Android v1.6.0",
+  "scope": "Native Android + website; existing catalog includes movies, anime and series",
+  "provider_architecture": {
+    "android_registry": "android/app/src/main/assets/source-providers.json",
+    "android_implementation": "android/app/src/main/java/com/hindianimestuff/app/SourceProviderRegistry.kt",
+    "web_registry": "assets/source-providers.js",
+    "android_initialization": "android/app/src/main/java/com/hindianimestuff/app/MainActivity.kt",
+    "native_source_filter": "android/app/src/main/java/com/hindianimestuff/app/Data.kt",
+    "web_player_integration": "assets/player.js",
+    "web_watch_template": "templates/watch.html"
+  },
+  "enabled_provider": "workers.dev (existing direct-media host family only)",
+  "not_implemented": "NeuroVerse third-party embed resolvers; the supplied APK manifest does not include their resolver engine source or documented authorized APIs.",
+  "validation": {
+    "web_provider_registry_js_syntax": "passed",
+    "web_player_js_syntax": "passed",
+    "android_gradle_build": "not run: ZIP has no Gradle wrapper and no build result is available",
+    "real_stream_playback": "not tested"
+  },
+  "catalog_audit": {
+    "items": 1878,
+    "encoded_episode_quality_urls": 21274,
+    "most_common_existing_host": "icy-feather-221c.jakcminasi.workers.dev",
+    "note": "The other observed hosts include download/embed pages and are intentionally not treated as direct playable streams."
+  }
+}

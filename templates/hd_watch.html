@@ -1,0 +1,158 @@
+{% extends "base.html" %}
+{% block title %}Watch {{ item.title }}{% if item.year %} ({{ item.year }}){% endif %} — {{ site_name }}{% endblock %}
+{% block head_extra %}
+<meta name="robots" content="noindex, follow">
+<link rel="stylesheet" href="{{ asset_prefix }}assets/player.css?v={{ build_version }}">
+<link rel="stylesheet" href="{{ asset_prefix }}assets/hd.css?v={{ build_version }}">
+{% endblock %}
+{% block content %}
+<div class="wp-page">
+
+  <div class="wp-topbar">
+    <a class="wp-back" href="{{ root_prefix }}hd.html">&larr; HD Movies &amp; Series</a>
+  </div>
+
+  <div class="hd-dim" id="hdDim" aria-hidden="true"></div>
+
+  <!-- ===== PLAYER (embedded). Its own Season / Episode / Language buttons are at the top of the player. ===== -->
+  <section class="hd-player" id="hdFrameBox" aria-label="Video player">
+    <button type="button" class="hd-fsexit" id="hdFsExit" hidden>&times; Close</button>
+    <div class="hd-start" id="hdStart" style="background-image:url('{{ item.poster }}')" role="button" tabindex="0" aria-label="Play">
+      <div class="hd-start-shade"></div>
+      <button type="button" class="hd-bigplay" aria-label="Play">
+        <svg viewBox="0 0 24 24" width="38" height="38" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+      </button>
+      <div class="hd-start-label" id="hdStartLabel"></div>
+    </div>
+  </section>
+
+  <!-- ===== NOW PLAYING + ACTIONS ===== -->
+  <div class="wp-now">
+    <div class="wp-now-text">
+      <h1 class="wp-now-title">{{ item.title }}{% if item.year %} <span class="wp-now-season">{{ item.year }}</span>{% endif %}</h1>
+      <div class="wp-now-ep" id="hdNowEp"></div>
+    </div>
+    <div class="wp-now-actions">
+      {% if is_series and hd_cfg.controls == 'params' and hd_cfg.seasons %}
+      <button type="button" class="wp-btn" id="hdPrev" aria-label="Previous episode">&laquo; Prev</button>
+      <button type="button" class="wp-btn wp-btn-primary" id="hdNext" aria-label="Next episode">Next &raquo;</button>
+      {% endif %}
+      <a class="wp-btn" href="{{ root_prefix }}report.html?title={{ item.title | urlencode }}&page=hd%2F{{ item.id }}.html">&#9888; Report</a>
+    </div>
+  </div>
+
+  <!-- ===== CONTROLS (outside the player) ===== -->
+  <div class="hd-ctl-block">
+    <div hidden>
+      <p class="hd-ctl-label">Language</p>
+      <div class="hd-chip-row" id="hdLangRow"></div>
+    </div>
+    <div hidden>
+      <p class="hd-ctl-label">Season</p>
+      <div class="hd-chip-row" id="hdSeasonRow"></div>
+    </div>
+    <div hidden>
+      <p class="hd-ctl-label">Episode</p>
+      <div id="hdEpBox"></div>
+    </div>
+    <div class="hd-util">
+      <button type="button" class="wp-btn wp-btn-primary" id="hdFull">&#9974; Fullscreen</button>
+      <button type="button" class="wp-btn" id="hdReload">&#8635; Reload</button>
+      <button type="button" class="wp-btn" id="hdWide">&#10530; Wide</button>
+      <button type="button" class="wp-btn" id="hdLights">&#9790; Lights off</button>
+    </div>
+    <p class="hd-note">Use the <b>Season / Episode / Language</b> buttons at the top of the player. If the video does not start, tap <b>Reload</b>.</p>
+
+    <div class="hd-debug" id="hdDebug" hidden>
+      <p class="hd-ctl-label">Player test (debug)</p>
+      <p class="hd-note">Pick a pattern, press Apply, and see whether the player jumps to that season / episode.</p>
+      <div class="hd-step">
+        <select id="hdDbgPattern" class="hd-sort"></select>
+        <input id="hdDbgS" type="number" min="1" value="2" aria-label="Season"><input id="hdDbgE" type="number" min="1" value="3" aria-label="Episode">
+      </div>
+      <div class="hd-step" style="margin-top:8px">
+        <input id="hdDbgLangParam" type="text" value="lang" style="width:86px" aria-label="Language parameter name">
+        <input id="hdDbgLang" type="text" placeholder="e.g. Hindi" style="width:110px" aria-label="Language value">
+        <button type="button" class="wp-btn wp-btn-primary" id="hdDbgApply">Apply</button>
+      </div>
+      <p class="hd-note" id="hdDbgHint"></p>
+      <p class="hd-note">Current player URL: <code id="hdDbgUrl">—</code></p>
+    </div>
+  </div>
+
+  <!-- ===== INFORMATION ===== -->
+  <section class="dl-section">
+    <h2 class="dl-section-title">Information</h2>
+    <div class="wp-info">
+      <div class="wp-info-poster">
+        <img src="{{ item.poster }}" alt="{{ item.title }}" onerror="this.style.display='none'">
+      </div>
+      <div class="wp-info-body">
+        <div class="dv-rating-row">
+          <div class="dv-genre-tags">
+            {% for g in item.genres %}<span class="dv-genre-tag">{{ g }}</span>{% endfor %}
+            {% for g in item.industry %}<span class="dv-genre-tag">{{ g }}</span>{% endfor %}
+          </div>
+        </div>
+        <div class="dv-pill-row">
+          <span class="dv-badge-type">{{ item.type }}</span>
+          {% if item.quality_tag %}<span class="dv-badge-type">{{ item.quality_tag }}</span>{% endif %}
+          {% if item.rating %}<span class="dv-info-pill dv-status-ok">&#9733; {{ item.rating }}</span>{% endif %}
+          {% if item.languages %}<span class="dv-info-pill dv-lang">{{ item.languages|join(' · ') }}</span>{% endif %}
+        </div>
+        {% if item.tagline and item.tagline != item.title %}<p class="hd-note"><i>{{ item.tagline }}</i></p>{% endif %}
+        {% if item.description %}<p class="dv-synopsis">{{ item.description }}</p>{% endif %}
+        <div class="dv-spec-grid">
+          {% if item.year %}<div class="dv-spec"><div class="dv-spec-label">Year</div><div class="dv-spec-value">{{ item.year }}</div></div>{% endif %}
+          {% if item.release_date %}<div class="dv-spec"><div class="dv-spec-label">Release</div><div class="dv-spec-value">{{ item.release_date }}</div></div>{% endif %}
+          {% if item.runtime %}<div class="dv-spec"><div class="dv-spec-label">Runtime</div><div class="dv-spec-value">{{ item.runtime }}</div></div>{% endif %}
+          {% if item.country %}<div class="dv-spec"><div class="dv-spec-label">Country</div><div class="dv-spec-value">{{ item.country }}</div></div>{% endif %}
+          {% if item.languages %}<div class="dv-spec"><div class="dv-spec-label">Language</div><div class="dv-spec-value">{{ item.languages|join(', ') }}</div></div>{% endif %}
+          {% if item.content_rating %}<div class="dv-spec"><div class="dv-spec-label">Rated</div><div class="dv-spec-value">{{ item.content_rating }}</div></div>{% endif %}
+          {% if item.original_title and item.original_title != item.title %}<div class="dv-spec"><div class="dv-spec-label">Original title</div><div class="dv-spec-value">{{ item.original_title }}</div></div>{% endif %}
+        </div>
+        {% if item.directors %}<p class="hd-person"><b>Director:</b> {{ item.directors|join(', ') }}</p>{% endif %}
+        {% if item.cast %}<p class="hd-person"><b>Cast:</b> {{ item.cast|join(', ') }}</p>{% endif %}
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== YOU MAY ALSO LIKE ===== -->
+  {% if related_items %}
+  <section class="dl-section">
+    <h2 class="dl-section-title"><svg class="ico ico-fill"><use href="#i-heart"/></svg> You May Also Like</h2>
+    <div class="dl-related-grid wp-related-grid">
+      {% for r in related_items %}
+      <a class="dl-related-card" href="{{ root_prefix }}hd/{{ r.id }}.html">
+        <img src="{{ r.poster }}" alt="{{ r.title }}" loading="lazy" onerror="this.src='{{ asset_prefix }}assets/logo.svg'">
+        <span class="dl-related-title">{{ r.title }}</span>
+      </a>
+      {% endfor %}
+    </div>
+  </section>
+  {% endif %}
+
+  <!-- ===== JOIN TELEGRAM ===== -->
+  <section class="wp-tg">
+    <div class="wp-tg-icon">
+      <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" fill="currentColor" viewBox="0 0 496 512"><path d="M446.7 98.6l-67.6 318.8c-5.1 22.5-18.4 28.1-37.3 17.5l-103-75.9-49.7 47.8c-5.5 5.5-10.1 10.1-20.7 10.1l7.4-104.9 190.9-172.5c8.3-7.4-1.8-11.5-12.9-4.1L117.8 284 16.2 252.2c-22.1-6.9-22.5-22.1 4.6-32.7L418.2 66.4c18.4-6.9 34.5 4.1 28.5 32.2z"/></svg>
+    </div>
+    <div class="wp-tg-text">
+      <strong>Join our Telegram</strong>
+      <span>New movies, series, daily updates &amp; backup links if this site goes down.</span>
+    </div>
+    <a class="wp-tg-btn" href="{{ telegram_join_url }}" target="_blank" rel="noopener">Join Now</a>
+  </section>
+
+  <!-- ===== COMMENTS ===== -->
+  <section class="dl-section wp-comments">
+    {% include "_comments_box.html" %}
+  </section>
+
+</div>
+{% endblock %}
+{% block scripts %}
+<script>window.HD_CFG = {{ hd_cfg|tojson }};</script>
+<script src="{{ asset_prefix }}assets/hd-watch.js?v={{ build_version }}"></script>
+{% include "_comments_script.html" %}
+{% endblock %}

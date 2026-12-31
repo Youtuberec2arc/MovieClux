@@ -1,30 +1,21 @@
-name: Build Android APK
 
-on:
-  workflow_dispatch:
-  push:
-    branches: [main, master]
+workflows:
+  android-apk:
+    name: Android APK Build
+    max_build_duration: 60
+    instance_type: mac_mini_m2
 
-jobs:
-  build:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
+    scripts:
+      - name: Set Android SDK
+        script: |
+          cd android
+          echo "sdk.dir=$ANDROID_SDK_ROOT" > local.properties
 
-      - uses: actions/setup-java@v4
-        with:
-          distribution: temurin
-          java-version: 17
+      - name: Build APK
+        script: |
+          cd android
+          chmod +x gradlew
+          ./gradlew assembleDebug
 
-      - uses: gradle/actions/setup-gradle@v4
-        with:
-          gradle-version: 8.7
-
-      - name: Build release APK
-        working-directory: android
-        run: gradle assembleRelease --no-daemon --stacktrace
-
-      - uses: actions/upload-artifact@v4
-        with:
-          name: HindiAnimestuff-apk
-          path: android/app/build/outputs/apk/release/*.apk
+    artifacts:
+      - "android/**/build/outputs/**/*.apk"
